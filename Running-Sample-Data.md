@@ -1,0 +1,1 @@
+First, ensure the AXIOME command is available by typing the command `axiome -h`.
