@@ -53,6 +53,6 @@ If installation of QIIME is complete, it will complete all of the steps. If ther
 
 ### Viewing the Results
 
-A file called "report.html" is created when the `axiome process` command is invoked. This HTML document can be opened in any web browser on your system (if you have graphical access), and will provide links to important analysis files. If the .axiome directory is downloaded from your server to a local machine, this file can still be used to navigate the results.
+A file called "report.html" is created when the `axiome process` command is invoked. This HTML document can be opened in any web browser on your system (if you have graphical access), and will provide links to important analysis files. If you do not have graphical access, you can download the sample.axiome directory to a local machine and the report.html file can be used to navigate the results.
 
 The subdirectories in the sample.axiome folder are all organized by pipeline step. Inside each of these directories are the directories for the submodule that was invoked for that step, and its resultant files. For example, in the created_otu_table folder, there is a qiime0 folder. This indicates that the "qiime" submodule was used to create the OTU table. Inside the qiime0 directory is a otu_table.biom file. This is the BIOM formatted OTU table.
