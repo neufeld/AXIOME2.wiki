@@ -12,5 +12,5 @@ In order to install with pip command given above, the Python pip package must be
 
 Many of the features require [QIIME](http://qiime.org). If not already installed, please follow the instructions on the [QIIME installation page](http://qiime.org/install/install.html).
 
-In particular, the sample data requires that RDP be installed for taxonomic classification. Instructions for installing RDP are on the QIIME installation page.
+In addition to the basic QIIME installation, the sample data requires that RDP be installed for taxonomic classification. Instructions for installing RDP are on the QIIME installation page.
 
