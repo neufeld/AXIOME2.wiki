@@ -1,4 +1,8 @@
-### Generating the Mapping File Template
+### Overview
+
+Two mapping files must be created. One which maps sample files to sample names (file mapping), and one which maps sample metadata to sample names (metadata mapping).
+
+### Generating the File Mapping Template
 
 The command `axiome utility mapping_template` will generate a file called "axiome_file_mapping_template.tsv". This file can be opened in Excel. The extension may have to be changed to .csv in order for Excel to be able to open it, but please note that **the file MUST be tab-separated when saved**.
 
